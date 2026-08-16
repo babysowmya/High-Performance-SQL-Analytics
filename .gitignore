@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+*.pid
+
+# Postgres data (if ever run outside Docker volumes)
+*.sql.bak
+pgdata/
+postgres-data/
+
+# Benchmark scratch/temp files created while testing
+*_before.txt
+*_after.txt
+w1.txt
+w2.txt
+w3.txt
+w4.txt
+w5.txt
+c1.txt
+c2.txt
+c3.txt
+c4.txt
+c5.txt
+temp_*.sql
+benchmarks/explain_*.sql
+benchmarks/explain_header.txt
+results/pgbench_*.txt
+results/recursive_referrals_output.txt
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment/secrets (in case credentials are ever externalized)
+.env
+.env.local
+
+# Logs
+*.log
